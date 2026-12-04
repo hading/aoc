@@ -11,6 +11,7 @@
 (def test-input (parse-input "test-input.txt"))
 (def input (parse-input "input.txt"))
 (def test-input-2 test-input)
+;;(def test-input (parse-input "test-input-2.txt"))
 
 (defn run-1 [input]
   input)
