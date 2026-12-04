@@ -10,6 +10,7 @@
 
 (def test-input (parse-input "test-input.txt"))
 (def input (parse-input "input.txt"))
+(def test-input-2 test-input)
 
 (defn run-1 [input]
   input)
@@ -24,7 +25,7 @@
   input)
 
 (defn test-2 []
-  (run-2 test-input))
+  (run-2 test-input-2))
 
 (defn main-2 []
   (run-2 input))
